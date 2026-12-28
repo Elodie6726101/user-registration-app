@@ -1,8 +1,32 @@
 {
-  "hash": "808752e3",
+  "hash": "09caba38",
   "configHash": "7bb1026e",
-  "lockfileHash": "e3b0c442",
-  "browserHash": "a8fc4658",
-  "optimized": {},
-  "chunks": {}
+  "lockfileHash": "aa1220e1",
+  "browserHash": "5e9c91d4",
+  "optimized": {
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "a9ba03d5",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "ad3dd8bb",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "8277709c",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "react-DgVJeC5g": {
+      "file": "react-DgVJeC5g.js",
+      "isDynamicEntry": false
+    }
+  }
 }
